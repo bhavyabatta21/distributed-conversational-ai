@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+// Request message containing the query
+message GenerateRequest {
+  string query = 1;
+}
+
+// Response message containing the generated text
+message GenerateResponse {
+  string response = 1;
+}
